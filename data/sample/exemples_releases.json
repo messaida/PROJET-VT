@@ -1,0 +1,82 @@
+[
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "Neo4j",
+  "title": "neo4j/neo4j nouvelle version stable",
+  "content": "Nouvelle version stable avec améliorations du moteur Cypher et corrections. Support renforcé du pattern matching. Mise à jour recommandée pour la production.",
+  "url": "https://exemple.local/demo/1",
+  "jours_avant": 12,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "Neo4j",
+  "title": "neo4j/neo4j version candidate",
+  "content": "Version candidate avec correctifs avant la sortie stable.",
+  "url": "https://exemple.local/demo/2",
+  "jours_avant": 40,
+  "prerelease": true
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "Memgraph",
+  "title": "memgraph/memgraph nouvelle version stable",
+  "content": "Version stable avec amélioration des performances du moteur en mémoire et nouvelles procédures d'analyse de graphes.",
+  "url": "https://exemple.local/demo/3",
+  "jours_avant": 20,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "Memgraph",
+  "title": "memgraph/memgraph version précédente",
+  "content": "Correctifs de stabilité et mise à jour des pilotes clients.",
+  "url": "https://exemple.local/demo/4",
+  "jours_avant": 75,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "PyG",
+  "title": "pyg-team/pytorch_geometric nouvelle version",
+  "content": "Nouvelles couches de graph neural network, meilleure prise en charge des grands graphes et des embeddings.",
+  "url": "https://exemple.local/demo/5",
+  "jours_avant": 30,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "GraphX",
+  "title": "apache/spark version avec GraphX",
+  "content": "Version de Spark incluant des corrections sur GraphX et des gains de performance du traitement distribué.",
+  "url": "https://exemple.local/demo/6",
+  "jours_avant": 95,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "TigerGraph",
+  "title": "tigergraph/ecosys mise à jour",
+  "content": "Mise à jour des exemples et des requêtes GSQL pour l'analyse de graphes distribuée.",
+  "url": "https://exemple.local/demo/7",
+  "jours_avant": 130,
+  "prerelease": false
+ },
+ {
+  "source": "Exemple GitHub",
+  "type": "release",
+  "techno": "Autre",
+  "title": "networkx/networkx nouvelle version",
+  "content": "Nouvelle version de la bibliothèque de graphes avec de nouveaux algorithmes.",
+  "url": "https://exemple.local/demo/8",
+  "jours_avant": 160,
+  "prerelease": false
+ }
+]
