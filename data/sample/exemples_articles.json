@@ -1,0 +1,65 @@
+[
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "Neo4j",
+  "title": "Neo4j et GraphRAG : améliorer la précision des LLM avec un knowledge graph",
+  "content": "Cet article montre comment coupler un knowledge graph et une architecture RAG pour réduire les hallucinations des LLM. Le graphe fournit un contexte structuré au modèle. Les résultats montrent une meilleure précision des réponses.",
+  "url": "https://exemple.local/demo/11",
+  "jours_avant": 8
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "GQL",
+  "title": "ISO GQL : le nouveau standard des langages de requêtes de graphes",
+  "content": "Le standard ISO GQL unifie les langages de requêtes de graphes. Cypher inspire fortement GQL. Les éditeurs annoncent leur support progressif du standard.",
+  "url": "https://exemple.local/demo/12",
+  "jours_avant": 15
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "Memgraph",
+  "title": "Memgraph : comparatif de performance sur des graphes de milliards de relations",
+  "content": "Benchmark du débit et de la latence d'un moteur de graphes en mémoire. Les tests portent sur la scalabilité et le traitement analytique.",
+  "url": "https://exemple.local/demo/13",
+  "jours_avant": 25
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "Neptune",
+  "title": "Amazon Neptune : analytics et scalabilité des lectures",
+  "content": "Présentation de la scalabilité horizontale des lectures et des performances d'un service de base de graphes managé.",
+  "url": "https://exemple.local/demo/14",
+  "jours_avant": 50
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "TigerGraph",
+  "title": "TigerGraph : traitement distribué de graphes à grande échelle",
+  "content": "Architecture distribuée, sharding et parallélisme pour l'analyse de très grands graphes.",
+  "url": "https://exemple.local/demo/15",
+  "jours_avant": 70
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "Autre",
+  "title": "Cypher contre Gremlin : quel langage de requête choisir",
+  "content": "Comparaison des deux langages de requête de graphes, de leur syntaxe et de leur écosystème.",
+  "url": "https://exemple.local/demo/16",
+  "jours_avant": 110
+ },
+ {
+  "source": "Exemple blog",
+  "type": "article",
+  "techno": "Autre",
+  "title": "Webinaire : rencontrez notre équipe commerciale",
+  "content": "Inscrivez-vous à notre événement et découvrez nos offres.",
+  "url": "https://exemple.local/demo/17",
+  "jours_avant": 5
+ }
+]

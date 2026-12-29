@@ -1,0 +1,194 @@
+[
+ {
+  "text": "ISO GQL standard published as the first new ISO database language since SQL",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "Cypher query language new features for pattern matching and path queries",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "openCypher and GQL alignment: what changes for graph query developers",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "Gremlin versus Cypher: comparing graph traversal and declarative query languages",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "SPARQL queries over RDF graphs and property graph query languages",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "GQL support added to the query engine, quantified path patterns and label expressions",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "Introduction to the ISO/IEC 39075 graph query language specification",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "Writing efficient Cypher queries with MATCH, WHERE and variable length paths",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "A formal semantics for graph pattern matching in property graph query languages",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "Nouveau langage de requête GQL standardisé ISO pour les bases de données graphes",
+  "category": "langages_requetes"
+ },
+ {
+  "text": "GraphRAG: combining knowledge graphs with retrieval-augmented generation to improve LLM accuracy",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Building a knowledge graph from documents with LLMs for question answering",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Graph neural networks for node classification and link prediction",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Using a graph database as memory for LLM agents and RAG pipelines",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Knowledge graph embeddings improve retrieval for large language models",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "LangChain and LlamaIndex integration with graph databases for RAG",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Reducing hallucinations of LLMs with knowledge graph grounding",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "PyTorch Geometric tutorial: training a GNN on molecular graphs",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Vector search and knowledge graph hybrid retrieval for generative AI",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Graphes de connaissances et RAG pour améliorer la précision des modèles de langage",
+  "category": "graph_ai_rag"
+ },
+ {
+  "text": "Benchmark of graph databases: throughput and latency on billion edge graphs",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Horizontal scalability of distributed graph databases with sharding",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "In-memory graph analytics engine processes billions of relationships",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Comparing Neo4j, Memgraph and TigerGraph performance on analytical workloads",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Distributed graph processing with GraphX on Spark clusters at scale",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Scaling PageRank and community detection to very large graphs",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Memory consumption and query latency of property graph stores",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Cluster architecture for high availability and read scalability of graph databases",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Performance tuning: indexes, caching and query planning for large graphs",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "Évaluation des performances et de la scalabilité horizontale des bases de graphes",
+  "category": "performance_scalabilite"
+ },
+ {
+  "text": "New release brings improvements, bug fixes and new features",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Release notes: version highlights and breaking changes",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Announcing the general availability of the new major version",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Changelog: upgrade instructions and deprecated features",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "We are happy to announce the latest stable release",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Patch release fixes security vulnerabilities and stability issues",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Neptune engine release adds support for new features",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Version released with performance improvements and updated drivers",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "What is new in this version: highlights of the release",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Nouvelle version stable disponible avec corrections et nouveautés",
+  "category": "mises_a_jour"
+ },
+ {
+  "text": "Company raises funding round to expand its sales team",
+  "category": "autre"
+ },
+ {
+  "text": "Webinar registration: join our upcoming event and meet the team",
+  "category": "autre"
+ },
+ {
+  "text": "Customer story: how a retailer improved its business",
+  "category": "autre"
+ },
+ {
+  "text": "Job opening: we are hiring software engineers",
+  "category": "autre"
+ },
+ {
+  "text": "Introduction to relational databases and SQL joins",
+  "category": "autre"
+ },
+ {
+  "text": "Conference recap and photos from the annual summit",
+  "category": "autre"
+ },
+ {
+  "text": "Pricing plans and licensing for enterprise customers",
+  "category": "autre"
+ },
+ {
+  "text": "Data warehouse modernization and ETL best practices",
+  "category": "autre"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "source": "Exemple arXiv",
+  "type": "paper",
+  "techno": "Autre",
+  "title": "Knowledge Graph Retrieval-Augmented Generation for Large Language Models",
+  "content": "We study retrieval-augmented generation with knowledge graphs. The graph structure improves the factual accuracy of large language models and reduces hallucinations.",
+  "url": "https://exemple.local/demo/21",
+  "jours_avant": 10
+ },
+ {
+  "source": "Exemple arXiv",
+  "type": "paper",
+  "techno": "GQL",
+  "title": "Formal semantics of GQL graph pattern matching",
+  "content": "We give a formal semantics for the pattern matching of the GQL graph query language and compare it with Cypher.",
+  "url": "https://exemple.local/demo/22",
+  "jours_avant": 35
+ },
+ {
+  "source": "Exemple arXiv",
+  "type": "paper",
+  "techno": "Autre",
+  "title": "Scalable graph neural network training on billion-edge graphs",
+  "content": "We propose a distributed training method for graph neural networks. The approach scales horizontally and reduces memory consumption and latency.",
+  "url": "https://exemple.local/demo/23",
+  "jours_avant": 60
+ },
+ {
+  "source": "Exemple arXiv",
+  "type": "paper",
+  "techno": "Autre",
+  "title": "A benchmark of distributed graph database systems",
+  "content": "We benchmark several graph database systems on analytical workloads. We measure throughput, latency and scalability on large graphs.",
+  "url": "https://exemple.local/demo/24",
+  "jours_avant": 90
+ },
+ {
+  "source": "Exemple arXiv",
+  "type": "paper",
+  "techno": "Autre",
+  "title": "Embedding methods for knowledge graph completion",
+  "content": "We compare embedding methods for knowledge graph completion and link prediction using graph neural network architectures.",
+  "url": "https://exemple.local/demo/25",
+  "jours_avant": 140
+ }
+]
