@@ -1,0 +1,88 @@
+{
+  "date_maj": "décembre 2026",
+  "criteres": {
+    "type": "Type",
+    "langage": "Langage de requête",
+    "licence": "Licence",
+    "deploiement": "Déploiement",
+    "scalabilite": "Scalabilité horizontale",
+    "traitement": "Mémoire / distribué",
+    "usages": "Cas d'usage"
+  },
+  "technos": [
+    {
+      "nom": "Neo4j",
+      "type": "Base de graphes native (property graph)",
+      "langage": "Cypher (Cypher 5 et Cypher 25), couvre la plupart du GQL obligatoire",
+      "licence": "Community : GPLv3. Enterprise : commerciale",
+      "deploiement": "Auto-hébergé ou cloud géré (Aura)",
+      "scalabilite": "Clustering en Enterprise ; sharding des propriétés avec Infinigraph (abonnement, pas sur Aura d'après la doc)",
+      "traitement": "Stockage disque avec cache mémoire ; cluster en Enterprise",
+      "usages": "Graphes de connaissances, GraphRAG, fraude, recommandation"
+    },
+    {
+      "nom": "Memgraph",
+      "type": "Base de graphes en mémoire (property graph)",
+      "langage": "Cypher",
+      "licence": "Community : BSL 1.1 (source disponible). Enterprise : MEL",
+      "deploiement": "Auto-hébergé (Docker, Kubernetes) ou Memgraph Cloud",
+      "scalabilite": "Réplication ; bascule automatique en Enterprise. Sharding : à vérifier",
+      "traitement": "En mémoire, avec persistance sur disque",
+      "usages": "Analyse temps réel, flux (Kafka), GraphRAG"
+    },
+    {
+      "nom": "Neptune",
+      "type": "Service de base de graphes géré (property graph et RDF)",
+      "langage": "openCypher, Gremlin, SPARQL",
+      "licence": "Propriétaire (service AWS payant)",
+      "deploiement": "Cloud AWS uniquement (Database, Serverless, Analytics)",
+      "scalabilite": "Jusqu'à 15 réplicas en lecture ; les écritures passent par l'instance principale",
+      "traitement": "Neptune Database : optimisé mémoire. Neptune Analytics : analyse en mémoire",
+      "usages": "Graphes de connaissances, fraude, applications sur AWS"
+    },
+    {
+      "nom": "TigerGraph",
+      "type": "Base de graphes analytique massivement parallèle",
+      "langage": "GSQL, openCypher, GQL (support partiel, à vérifier)",
+      "licence": "Propriétaire ; Community Edition gratuite",
+      "deploiement": "Auto-hébergé ou cloud (Savanna)",
+      "scalabilite": "Graphe partitionné et distribué (Enterprise, Savanna) ; Community limitée à un serveur",
+      "traitement": "Traitement en mémoire, distribué",
+      "usages": "Analyses à plusieurs sauts, fraude, client 360"
+    },
+    {
+      "nom": "GraphX",
+      "type": "Composant de calcul de graphes d'Apache Spark (pas une base)",
+      "langage": "Pas de langage de requête : API Scala (RDD, Pregel)",
+      "licence": "Apache 2.0",
+      "deploiement": "Sur un cluster Spark",
+      "scalabilite": "Oui, via Spark. Déprécié depuis Spark 4.0",
+      "traitement": "Distribué, en mémoire (RDD)",
+      "usages": "Traitements batch : PageRank, composantes connexes"
+    },
+    {
+      "nom": "PyG",
+      "type": "Bibliothèque de Graph Neural Networks pour PyTorch (pas une base)",
+      "langage": "Pas de langage de requête : API Python",
+      "licence": "MIT",
+      "deploiement": "Bibliothèque Python (CPU ou GPU)",
+      "scalabilite": "Echantillonnage par mini-batch et multi-GPU ; multi-machines : à vérifier selon la version",
+      "traitement": "En mémoire ; entraînement distribué possible",
+      "usages": "Classification de noeuds, prédiction de liens, recommandation"
+    }
+  ],
+  "gql_cypher": [
+    "GQL (ISO/IEC 39075:2024) est la norme ISO d'un langage de requête pour les graphes de propriétés, publiée en 2024.",
+    "Cypher a été créé par Neo4j et ouvert via le projet openCypher en 2015. GQL reprend une bonne partie de sa syntaxe, en particulier MATCH / RETURN.",
+    "Cypher n'est pas identique à GQL : d'après Neo4j, la majorité des fonctionnalités obligatoires sont couvertes, mais pas toutes, et Cypher a des extensions propres.",
+    "Il faut donc vérifier la conformité de chaque produit avant de considérer qu'une requête est portable."
+  ],
+  "sources": [
+    "https://neo4j.com/docs/cypher-manual/25/appendix/gql-conformance/",
+    "https://neo4j.com/docs/operations-manual/current/scalability/sharded-property-databases/overview/",
+    "https://github.com/memgraph/memgraph",
+    "https://aws.amazon.com/neptune/faqs/",
+    "https://www.tigergraph.com/community-edition/",
+    "https://groups.google.com/g/graphframes/c/3yhZlAem47Q"
+  ]
+}

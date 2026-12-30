@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GraphWatch - {% block titre %}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">GraphWatch</a>
+    <nav>
+      {% for url, nom in [('/', 'Tableau de bord'), ('/veille', 'Veille'), ('/alertes', 'Alertes'),
+                          ('/comparatif', 'Comparatif'), ('/rapport', 'Rapport')] %}
+      <a href="{{ url }}" {% if request.path == url %}class="actif"{% endif %}>{{ nom }}</a>
+      {% endfor %}
+    </nav>
+    <form method="post" action="/refresh">
+      <button>Actualiser</button>
+    </form>
+  </header>
+  <main>
+    {% block contenu %}{% endblock %}
+  </main>
+  <footer>Veille technologique sur les bases et l'analytique de graphes - M1 Big Data, USTHB</footer>
+</body>
+</html>

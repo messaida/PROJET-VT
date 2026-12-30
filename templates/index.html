@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block titre %}Tableau de bord{% endblock %}
+{% block contenu %}
+<h1>Tableau de bord</h1>
+<div class="cartes">
+  <div class="carte"><span>Items collectés</span><strong>{{ stats.total }}</strong></div>
+  <a class="carte rouge" href="/alertes"><span>Alertes</span><strong>{{ stats.alertes }}</strong></a>
+</div>
+
+<div class="graphes">
+  <div class="bloc"><h2>Par technologie</h2><canvas id="techno"></canvas></div>
+  <div class="bloc"><h2>Par catégorie</h2><canvas id="categorie"></canvas></div>
+  <div class="bloc large"><h2>Par mois</h2><canvas id="mois"></canvas></div>
+</div>
+
+<h2>Derniers items</h2>
+{% for i in items %}
+  {% include "_item.html" %}
+{% else %}
+  <p>La base est vide pour le moment.</p>
+{% endfor %}
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script>
+  const stats = {{ stats|tojson }};
+  const noms = {{ CATEGORIES|tojson }};
+
+  function graphe(id, type, labels, valeurs) {
+    // sans internet le CDN ne charge pas
+    if (typeof Chart === "undefined") {
+      document.getElementById(id).replaceWith("Graphique indisponible (pas de connexion).");
+      return;
+    }
+    new Chart(document.getElementById(id), {
+      type: type,
+      data: { labels: labels, datasets: [{ label: "Items", data: valeurs,
+              backgroundColor: ["#2457a6", "#3c8dbc", "#2a9d8f", "#e9a23b", "#d1495b", "#7b5ea7", "#6c8a3b", "#8d99ae"],
+              borderColor: "#2457a6" }] },
+      options: { plugins: { legend: { display: type === "doughnut" } } }
+    });
+  }
+
+  graphe("techno", "bar", Object.keys(stats.par_techno), Object.values(stats.par_techno));
+  graphe("categorie", "doughnut", Object.keys(stats.par_categorie).map(c => noms[c] || c),
+         Object.values(stats.par_categorie));
+  const mois = Object.keys(stats.par_mois).sort();
+  graphe("mois", "line", mois, mois.map(m => stats.par_mois[m]));
+</script>
+{% endblock %}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block titre %}Veille{% endblock %}
+{% block contenu %}
+<h1>Veille</h1>
+<form class="filtres bloc" method="get">
+  <label>Mots-clés
+    <input type="search" name="q" value="{{ filtres.q }}" placeholder="ex : vector index">
+  </label>
+  <label>Techno
+    <select name="techno">
+      <option value="">Toutes</option>
+      {% for t in TECHNOS %}<option {% if filtres.techno == t %}selected{% endif %}>{{ t }}</option>{% endfor %}
+    </select>
+  </label>
+  <label>Catégorie
+    <select name="categorie">
+      <option value="">Toutes</option>
+      {% for code, nom in CATEGORIES.items() %}
+      <option value="{{ code }}" {% if filtres.categorie == code %}selected{% endif %}>{{ nom }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Type
+    <select name="type">
+      <option value="">Tous</option>
+      {% for code, nom in TYPES.items() %}
+      <option value="{{ code }}" {% if filtres.type == code %}selected{% endif %}>{{ nom }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Du <input type="date" name="debut" value="{{ filtres.debut }}"></label>
+  <label>Au <input type="date" name="fin" value="{{ filtres.fin }}"></label>
+  <div>
+    <button>Filtrer</button>
+    <a href="/veille">Effacer</a>
+  </div>
+</form>
+
+<p>{{ total }} résultat(s){% if total > 100 %}, les 100 plus récents sont affichés{% endif %}</p>
+{% for i in items %}
+  {% include "_item.html" %}
+{% else %}
+  <p>Aucun item ne correspond à ces critères.</p>
+{% endfor %}
+{% endblock %}

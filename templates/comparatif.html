@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block titre %}Comparatif{% endblock %}
+{% block contenu %}
+<h1>Comparatif des technologies</h1>
+<p class="meta">Informations vérifiées en {{ m.date_maj }}. Les offres et licences changent souvent.</p>
+<div class="tableau bloc">
+  <table>
+    <tr>
+      <th>Critère</th>
+      {% for t in m.technos %}<th>{{ t.nom }}</th>{% endfor %}
+    </tr>
+    {% for cle, libelle in m.criteres.items() %}
+    <tr>
+      <th>{{ libelle }}</th>
+      {% for t in m.technos %}<td>{{ t[cle] }}</td>{% endfor %}
+    </tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="bloc encart">
+  <h2>ISO GQL et Cypher</h2>
+  {% for p in m.gql_cypher %}<p>{{ p }}</p>{% endfor %}
+</div>
+
+<h2>Sources</h2>
+<ul>
+  {% for url in m.sources %}<li><a href="{{ url }}" target="_blank" rel="noopener">{{ url }}</a></li>{% endfor %}
+</ul>
+{% endblock %}
