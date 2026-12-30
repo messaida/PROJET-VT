@@ -1,0 +1,9 @@
+<article class="item {% if i.is_alert %}alerte{% endif %}">
+  <h3><a href="{{ i.url|lien }}" target="_blank" rel="noopener">{{ i.title }}</a></h3>
+  <p class="meta">
+    <span class="badge">{{ i.techno }}</span>
+    <span class="badge gris">{{ CATEGORIES.get(i.category, i.category) }}</span>
+    {{ TYPES.get(i.type, i.type) }} · {{ i.source }} · {{ (i.published_at or '')[:10] }}
+  </p>
+  <p>{{ i.summary or 'Pas de résumé.' }}</p>
+</article>

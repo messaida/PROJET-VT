@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block titre %}Alertes{% endblock %}
+{% block contenu %}
+<h1>Alertes en cours</h1>
+{% for i in items %}
+  {% include "_item.html" %}
+{% else %}
+  <p>Aucune alerte.</p>
+{% endfor %}
+{% endblock %}

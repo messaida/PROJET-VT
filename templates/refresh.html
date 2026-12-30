@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block titre %}Actualisation{% endblock %}
+{% block contenu %}
+<h1>Actualisation</h1>
+{% if erreur %}
+  <p class="item alerte">La collecte a échoué : {{ erreur }}</p>
+{% else %}
+  {% if resultat.mode == "hors-ligne" %}
+  <p class="item alerte">Mode hors-ligne : ce sont des données d'exemple, pas de vraies actualités.</p>
+  {% endif %}
+  <div class="cartes">
+    {% for cle, nom in [('collectes', 'Collectés'), ('gardes', 'Gardés'), ('nouveaux', 'Nouveaux'), ('alertes', 'Alertes')] %}
+    <div class="carte"><span>{{ nom }}</span><strong>{{ resultat.get(cle, 0) }}</strong></div>
+    {% endfor %}
+  </div>
+  {% if resultat.tendances %}
+  <div class="bloc">
+    <h2>Mots fréquents par mois (cette collecte)</h2>
+    {% for mois, mots in resultat.tendances|dictsort %}
+    <p><b>{{ mois }}</b> : {% for mot, n in mots %}{{ mot }} ({{ n }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endif %}
+<p><a href="/">Retour au tableau de bord</a></p>
+{% endblock %}
