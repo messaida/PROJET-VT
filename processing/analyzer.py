@@ -57,6 +57,9 @@ def est_recent(date_iso):
 
 
 def est_alerte(item):
+    # date inconnue : on ne sait pas si c'est recent, donc pas d'alerte
+    if item.get("date_inconnue"):
+        return 0
     if not est_recent(item.get("published_at")):
         return 0
     # on saute les pre-releases

@@ -113,6 +113,12 @@ def choisir_categorie(item):
     return categorie_ml(item) or categorie_mots_cles(item)
 
 
+def parle_de_graphes(item):
+    texte = texte_item(item)
+    motif = r"\bgraphs?\b|\bgraphrag\b|\bgnn\b|\bcypher\b|\bgql\b|\bsparql\b|\bgremlin\b"
+    return re.search(motif, texte) is not None
+
+
 def trop_ancien(item):
     if item.get("date_inconnue"):
         return False
@@ -144,6 +150,9 @@ def filtrer(items):
         it["score"] = calculer_score(it, techno)
         # les releases des repos suivis sont toujours gardees
         if it.get("type") != "release" and it["score"] < config.SEUIL_SCORE:
+            continue
+        # sans techno connue, il faut au moins que le texte parle de graphes
+        if it.get("type") != "release" and techno == "Autre" and not parle_de_graphes(it):
             continue
         it["category"] = choisir_categorie(it)
         gardes.append(it)

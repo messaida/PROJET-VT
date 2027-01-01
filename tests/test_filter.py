@@ -72,3 +72,13 @@ def test_sans_date_pas_jete():
     x["published_at"] = "2015-01-01T00:00:00"
     x["date_inconnue"] = True
     assert len(f.filtrer([x])) == 1
+
+
+def test_hors_sujet_sans_graphe_jete():
+    x = it("Amazon ElastiCache launches", "Valkey Search cluster performance benchmark throughput latency", url="e1")
+    assert f.filtrer([x]) == []
+
+
+def test_sujet_graphe_sans_techno_garde():
+    x = it("Benchmark of a distributed graph engine", "throughput and latency on large graphs", url="e2")
+    assert len(f.filtrer([x])) == 1

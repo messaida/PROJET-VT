@@ -68,3 +68,8 @@ def test_tendances_ignore_sans_date():
     items = [{"published_at": "2026-12-03T00:00:00", "title": "cypher", "summary": "",
               "date_inconnue": True}]
     assert a.tendances(items) == {}
+
+
+def test_pas_alerte_si_date_inconnue():
+    assert a.est_alerte({"type": "article", "title": "GQL standard", "published_at": date(0),
+                         "date_inconnue": True}) == 0
